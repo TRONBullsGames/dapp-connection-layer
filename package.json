@@ -1,0 +1,1 @@
+{"description":"Testnet-first dapp connection layer: domain verification, transaction guard, testnet enforcement, key derivation. Code only — nothing deployed, nothing signed, no funds moved.","engines":{"node":">=24"},"name":"dapp-connection-layer","private":true,"scripts":{"test":"node --test"},"type":"commonjs","version":"0.1.0"}
