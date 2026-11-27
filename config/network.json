@@ -1,0 +1,1 @@
+{"mainnetOk":{},"note":"USER-EDITABLE. Testnet is the default everywhere; mainnet is refused unless the exact dapp origin is set to true here, per origin. Default is an empty object: nothing is mainnet-OK. Example (only after the user explicitly approves that dapp on mainnet): { \"app.uniswap.org\": true }"}
